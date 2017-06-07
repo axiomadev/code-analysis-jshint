@@ -3,7 +3,13 @@
   "description": "Axioma Standard's Library. JSHINT rule sets for auto checking coding standards",
   "homepage": "http://lab.axioma.lv/code-analysis/jshint",
   "version": "0.0.1",
-  "license": "proprietary",
+  "license": "Proprietary",
+  "authors": [
+    {
+      "name": "AXIOMA",
+      "homepage": "https://www.axiomadev.com"
+    }
+  ],
   "support" : {
     "source": "http://lab.axioma.lv/code-analysis/jshint",
     "issues": "http://lab.axioma.lv/code-analysis/jshint"
