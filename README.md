@@ -3,12 +3,13 @@ JavaScript Code Analyzing Configuration
 
 _*Developed by Axioma Teams*_
 
-_Version 1.0 ([last commit](http://lab.axioma.lv/code-analysis/jshint/commit/8c77e206b3ff25dab943ff894640c46709893cbe))_
+_Version 1.0.1 ([last commit](http://lab.axioma.lv/code-analysis/jshint/commit/550f68dcb5561ad670044fd7b39b7af201ef401d))_
 
 Developed inspired of [JavaScript Coding Standard Document](http://lab.axioma.lv/library/axioma-docs/blob/master/code/standards-js.md)
 
-#### Using Applications
-- [jshint](http://jshint.com/docs/)
+#### Setting Up package
+
+http://lab.axioma.lv/library/axioma-docs/blob/master/code/gitlab-ci-configuration.md#setting-up
 
 #### List used of rules
 
@@ -24,4 +25,5 @@ Developed inspired of [JavaScript Coding Standard Document](http://lab.axioma.lv
 - Warn when variables are defined but never used.
 
 #### Documentation
+- [JSHint](http://jshint.com/docs/)
 - [Axioma JS Standard Document](http://lab.axioma.lv/library/axioma-docs/blob/master/code/standards-js.md)
