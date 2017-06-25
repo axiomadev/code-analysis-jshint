@@ -1,10 +1,14 @@
 JavaScript Code Analyzing Configuration
 ---------------------------------------
 
-Developed by Axioma Teams
+_*Developed by Axioma Teams*_
+
+_Version 1.0 ([last commit](http://lab.axioma.lv/code-analysis/jshint/commit/8c77e206b3ff25dab943ff894640c46709893cbe))_
+
+Developed inspired of [JavaScript Coding Standard Document](http://lab.axioma.lv/library/axioma-docs/blob/master/code/standards-js.md)
 
 #### Using Applications
-- jshint
+- [jshint](http://jshint.com/docs/)
 
 #### List used of rules
 
