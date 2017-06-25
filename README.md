@@ -22,3 +22,6 @@ Developed inspired of [JavaScript Coding Standard Document](http://lab.axioma.lv
 - Enforce placing 'use strict' at the top function scope
 - Prohibit use of explicitly undeclared variables.
 - Warn when variables are defined but never used.
+
+#### Documentation
+- [Axioma JS Standard Document](http://lab.axioma.lv/library/axioma-docs/blob/master/code/standards-js.md)
