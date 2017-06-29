@@ -3,7 +3,7 @@ JavaScript Code Analyzing Configuration
 
 _*Developed by Axioma Teams*_
 
-_Version 1.0.1 ([last commit](http://lab.axioma.lv/code-analysis/jshint/commit/550f68dcb5561ad670044fd7b39b7af201ef401d))_
+_Version 1.0.0 ([last commit](http://lab.axioma.lv/code-analysis/jshint/commit/550f68dcb5561ad670044fd7b39b7af201ef401d))_
 
 Developed inspired of [JavaScript Coding Standard Document](http://lab.axioma.lv/library/axioma-docs/blob/master/code/standards-js.md)
 
