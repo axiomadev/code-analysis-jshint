@@ -1,3 +1,6 @@
+How It Works??? How to point version of repo?
+
+
 JavaScript Code Analyzing Configuration
 ---------------------------------------
 
